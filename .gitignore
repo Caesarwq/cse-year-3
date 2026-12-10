@@ -1,0 +1,11 @@
+# Simulation outputs
+*.vcd
+*.vvp
+alu_sim
+work/
+transcript
+*.bak
+
+# OS
+.DS_Store
+Thumbs.db

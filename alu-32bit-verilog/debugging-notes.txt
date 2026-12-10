@@ -1,0 +1,4 @@
+Full adder, subtracter files produce incorrect results.
+
+in full_adder file this line "and(and2_out, a, cin);" was incorrect and should be converted to (and2_out, xor1_out,cin).
+in subtracter file adder_32bit adder_inst (.a(a), .b(b_complement), .cin(1'b0), .sum(diff)); should be .cin(1'b1) becuase of two's complement
